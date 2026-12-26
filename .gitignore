@@ -1,0 +1,14 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Local Python and notebook state
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.local
+.streamlit/secrets.toml

@@ -1,0 +1,11 @@
+city,origin_week,first_week,last_week,forecast,actual,error,absolute_error_pct
+Bengaluru,11,12,15,5264,4842,422,8.72
+Bengaluru,12,13,16,4884,4844,40,0.83
+Mumbai,11,12,15,4532,4381,151,3.45
+Mumbai,12,13,16,4296,4418,-122,2.76
+Gurugram,11,12,15,2744,2605,139,5.34
+Gurugram,12,13,16,2628,2567,61,2.38
+Hyderabad,11,12,15,2624,2474,150,6.06
+Hyderabad,12,13,16,2432,2451,-19,0.78
+All cities,11,12,15,15164,14302,862,6.03
+All cities,12,13,16,14240,14280,-40,0.28

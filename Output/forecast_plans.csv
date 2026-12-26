@@ -1,0 +1,13 @@
+plan,city,orders,orders_per_store_night,needed_to_break_even,margin,margin_low,margin_high
+As it is now,Bengaluru,4892,43.7,47.0,-18408,-47339,10523
+As it is now,Mumbai,4444,39.7,46.5,-37900,-52588,-23212
+As it is now,Gurugram,2476,22.1,48.0,-138953,-149091,-128816
+As it is now,Hyderabad,2340,20.9,44.8,-137534,-147013,-128055
+₹25 fee for everyone,Bengaluru,4841,43.2,38.0,35571,111,71031
+₹25 fee for everyone,Mumbai,4203,37.5,36.1,10502,-7422,28426
+₹25 fee for everyone,Gurugram,2282,20.4,37.5,-117528,-129496,-105560
+₹25 fee for everyone,Hyderabad,2319,20.7,35.9,-108975,-120709,-97241
+₹25 fee and fewer stores,Bengaluru,4841,43.2,38.0,35571,111,71031
+₹25 fee and fewer stores,Mumbai,4203,37.5,36.1,10502,-7422,28426
+₹25 fee and fewer stores,Gurugram,2282,40.8,37.5,11272,-696,23240
+₹25 fee and fewer stores,Hyderabad,2319,41.4,35.9,19825,8091,31559

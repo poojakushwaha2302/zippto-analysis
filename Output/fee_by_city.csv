@@ -1,0 +1,5 @@
+city,orders_now,total_now,per_order_now,orders_with_fee,total_with_fee,range_low,range_high,per_order_with_fee,orders_per_store_night,needed_to_break_even,total_with_fee_after_refunds
+Bengaluru,10070,-17815.72,-1.77,9552.38,75430.2,42433.05,108427.36,7.9,42.64,37.2,-55432.54
+Gurugram,5239,-265379.95,-50.65,4726.67,-226502.28,-249830.08,-203174.47,-47.92,21.1,37.66,-291420.55
+Hyderabad,5061,-263896.17,-52.14,4809.42,-210871.1,-234934.22,-186807.98,-43.85,21.47,36.35,-258489.78
+Mumbai,8973,-84421.58,-9.41,8220.49,-6085.75,-36899.4,24727.91,-0.74,36.7,37.14,-117197.14

@@ -1,0 +1,5 @@
+measure,control,free_delivery,difference,range_95,change_pct,p_value,p_corrected
+Conversion,0.2118,0.2153,+0.0035,-0.0043 to +0.0114,+1.67%,0.38,0.75
+Frequency (night orders per assigned customer),0.6501,0.7467,+0.0966,+0.0670 to +0.1262,+14.85%,1.7e-10,5e-10
+"Order value (GMV per night order, ₹)",474.5427,475.5359,+0.9932,-4.2066 to +6.1930,+0.21%,0.71,0.75
+"Margin (night, per assigned customer, ₹)",40.2984,27.8211,-12.4774,-14.1554 to -10.7993,-30.96%,5.5e-48,2.2e-47

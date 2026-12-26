@@ -1,0 +1,5 @@
+city,orders,two_store_nights,four_store_nights,store_nights,fixed_cost,fee_margin,pilot_margin,rollout_margin
+Bengaluru,4841,0,28,112,257600,35571,35571,35571
+Mumbai,4203,0,28,112,257600,10502,10502,10502
+Gurugram,2282,14,14,84,193200,-117528,-53128,11272
+Hyderabad,2319,14,14,84,193200,-108975,-44575,19825

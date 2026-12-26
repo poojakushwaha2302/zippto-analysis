@@ -1,0 +1,13 @@
+plan,city,stores,expected,quiet_night,busy_night,hour_00,hour_01,hour_02,hour_03
+As it is now,Bengaluru,4,43.7,33,55,18.3,13.1,7.9,4.4
+As it is now,Mumbai,4,39.7,30,50,16.6,11.9,7.2,4.0
+As it is now,Gurugram,4,22.1,15,30,9.3,6.6,4.0,2.2
+As it is now,Hyderabad,4,20.9,14,29,8.7,6.3,3.8,2.1
+₹25 fee for everyone,Bengaluru,4,43.2,33,54,18.1,13.0,7.8,4.4
+₹25 fee for everyone,Mumbai,4,37.5,28,48,15.7,11.2,6.8,3.8
+₹25 fee for everyone,Gurugram,4,20.4,13,28,8.5,6.1,3.7,2.1
+₹25 fee for everyone,Hyderabad,4,20.7,14,28,8.7,6.2,3.7,2.1
+₹25 fee and fewer stores,Bengaluru,4,43.2,33,54,18.1,13.0,7.8,4.4
+₹25 fee and fewer stores,Mumbai,4,37.5,28,48,15.7,11.2,6.8,3.8
+₹25 fee and fewer stores,Gurugram,2,40.8,31,52,17.1,12.2,7.4,4.1
+₹25 fee and fewer stores,Hyderabad,2,41.4,31,52,17.3,12.4,7.5,4.2

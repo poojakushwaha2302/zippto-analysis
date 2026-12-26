@@ -1,0 +1,5 @@
+city,expected,quiet_night,busy_night,hour_00,hour_01,hour_02,hour_03
+Bengaluru,43.7,33,55,18.3,13.1,7.9,4.4
+Mumbai,39.7,30,50,16.6,11.9,7.2,4.0
+Gurugram,22.1,15,30,9.3,6.6,4.0,2.2
+Hyderabad,20.9,14,29,8.7,6.3,3.8,2.1

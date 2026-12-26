@@ -1,0 +1,21 @@
+method,weeks_ahead,origins,mape_pct
+Same as last week,1,5,2.52
+Same as last week,2,4,3.22
+Same as last week,3,3,1.48
+Same as last week,4,2,3.45
+Average of last 2 weeks,1,5,2.97
+Average of last 2 weeks,2,4,2.44
+Average of last 2 weeks,3,3,2.41
+Average of last 2 weeks,4,2,4.91
+Average of last 4 weeks,1,5,3.55
+Average of last 4 weeks,2,4,4.32
+Average of last 4 weeks,3,3,4.85
+Average of last 4 weeks,4,2,6.97
+Smoothed level,1,5,3.13
+Smoothed level,2,4,3.35
+Smoothed level,3,3,3.6
+Smoothed level,4,2,5.77
+Straight-line trend,1,5,3.3
+Straight-line trend,2,4,5.13
+Straight-line trend,3,3,7.04
+Straight-line trend,4,2,7.27

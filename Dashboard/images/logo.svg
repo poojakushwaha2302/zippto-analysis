@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="286" viewBox="48 36 770 286" role="img" aria-label="Zippto">
+  <title>Zippto</title>
+
+  <!-- zip -->
+  <g fill="#8EBD54">
+    <rect x="60" y="100" width="120" height="32"/>
+    <rect x="60" y="208" width="120" height="32"/>
+    <circle cx="220" cy="67" r="19"/>
+    <rect x="204" y="100" width="32" height="140"/>
+    <rect x="262" y="100" width="32" height="210"/>
+  </g>
+  <polygon points="134,132 180,132 106,208 60,208" fill="#608E48"/>
+  <circle cx="332" cy="170" r="54" fill="none" stroke="#8EBD54" stroke-width="32"/>
+
+  <!-- pto -->
+  <g fill="#002C28">
+    <rect x="420" y="100" width="32" height="210"/>
+    <rect x="578" y="100" width="70" height="32"/>
+  </g>
+  <g fill="none" stroke="#002C28" stroke-width="32">
+    <circle cx="490" cy="170" r="54"/>
+    <path d="M608 62 V200 A24 24 0 0 0 632 224 H650"/>
+    <circle cx="736" cy="170" r="54"/>
+  </g>
+</svg>
