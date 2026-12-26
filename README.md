@@ -5,9 +5,10 @@
 <p align="center">India AI Open · Round 2 · Data Analyst (Build)</p>
 
 <p align="center">
+<a href="https://zippto-night-owl-pooja.streamlit.app/"><b>Live dashboard</b></a> ·
 <a href="Report/Zippto_Night_Owl_Report.pdf"><b>Report</b></a> ·
 <a href="Report/CFO_Memo.pdf"><b>CFO memo</b></a> ·
-<a href="Documentation/4_dashboard_pages.md"><b>Dashboard</b></a> ·
+<a href="Documentation/4_dashboard_pages.md"><b>Dashboard guide</b></a> ·
 <a href="#answers-to-the-12-questions"><b>12 answers</b></a> ·
 <a href="Documentation/8_bonus_and_insights.md"><b>Bonus</b></a> ·
 <a href="Documentation/7_ai_judgment.md"><b>AI judgment</b></a> ·
@@ -36,7 +37,7 @@ python3 -m pip install -r Dashboard/requirements.txt
 python3 -m streamlit run Dashboard/app.py
 ```
 
-![Overview page of the dashboard](Documentation/screenshots/1_overview.png)
+[![Open the live dashboard from the overview](Documentation/screenshots/1_overview.png)](https://zippto-night-owl-pooja.streamlit.app/)
 
 ## Key findings
 
@@ -59,7 +60,7 @@ python3 -m streamlit run Dashboard/app.py
 | **M2** Unit economics | [Margin by hour band and city](Documentation/5_experiment_and_decision.md#margin-by-hour-band-and-city) | [Notebook 3](Notebooks/03_decision_and_experiment.ipynb) · [24-row cost table](Output/unit_economics.csv) |
 | **M3** The 12 questions | [Answers](#answers-to-the-12-questions), with [their queries](Documentation/2_analysis.md#answers-with-queries) | [`answer_table.csv`](Output/answer_table.csv), [`check_answers.py`](check_answers.py) |
 | **M4** Experiment readout | [Experiment](Documentation/5_experiment_and_decision.md#was-the-experiment-fair) | [Notebook 3](Notebooks/03_decision_and_experiment.ipynb) · [24-row cost table](Output/unit_economics.csv) |
-| **M5** Dashboard | [Dashboard pages](Documentation/4_dashboard_pages.md) | [`Dashboard/`](Dashboard), [measures](Documentation/3_measures.md) |
+| **M5** Dashboard | [Live dashboard](https://zippto-night-owl-pooja.streamlit.app/) · [Dashboard pages](Documentation/4_dashboard_pages.md) | [`Dashboard/`](Dashboard), [measures](Documentation/3_measures.md) |
 | **M6** CFO memo | [CFO memo](Documentation/6_cfo_memo.md) | [One-page PDF](Report/CFO_Memo.pdf) |
 | **M7** AI judgment | [AI judgment](Documentation/7_ai_judgment.md) | |
 | **Bonus** Do night users order more by day? | [Four checks](Documentation/8_bonus_and_insights.md#do-night-users-order-more-by-day) | [Notebook 4](Notebooks/04_bonus.ipynb), [dashboard page](Documentation/4_dashboard_pages.md#day-orders) |
